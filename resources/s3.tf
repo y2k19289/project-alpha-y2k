@@ -1,5 +1,5 @@
 module "s3_project_alpha" {
-  source = "git::https://github.com/y2k19289/iac-y2k-s3-wrapper.git?ref=0.0.1"
+  source = "git::https://github.com/y2k19289/iac-y2k-s3-wrapper.git?ref=main"
 
   aws_region = var.aws_region
 
