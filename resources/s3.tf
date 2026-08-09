@@ -1,9 +1,9 @@
 module "s3_project_alpha" {
 	source = "git::https://github.com/y2k19289/iac-y2k-s3-wrapper.git?ref=0.0.1"
 
-	aws_region = "us-east-1"
+	aws_region = var.aws_region
 
-	aws_s3_bucket_name = "y2k-project-alpha"
+	aws_s3_bucket_name = "y2k-project-alpha-${local.global_service_suffix}"
 	tags = {
 		project     = "project-alpha-y2k"
 		environment = "dev"
